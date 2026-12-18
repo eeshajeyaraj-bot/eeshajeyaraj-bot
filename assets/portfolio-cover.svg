@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">Personal Portfolio</title><desc id="desc">Minimal portfolio project cover in ivory, taupe and espresso.</desc>
+<rect width="900" height="420" fill="#F4EFE6"/><rect x="34" y="34" width="832" height="352" rx="5" fill="#DED1BF" opacity=".48"/>
+<text x="72" y="86" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#A96F55">SELECTED WORK  /  02</text>
+<text x="72" y="150" font-family="Georgia,serif" font-size="50" fill="#352B25">Personal Portfolio</text>
+<text x="72" y="186" font-family="Arial,sans-serif" font-size="17" fill="#76675B">A personal space for work, ideas and contact.</text>
+<rect x="72" y="226" width="756" height="112" rx="4" fill="#F4EFE6" stroke="#AA9681"/>
+<rect x="72" y="226" width="756" height="24" fill="#352B25"/><circle cx="91" cy="238" r="4" fill="#DED1BF"/><circle cx="108" cy="238" r="4" fill="#AA9681"/><circle cx="125" cy="238" r="4" fill="#A96F55"/>
+<text x="100" y="292" font-family="Georgia,serif" font-size="28" fill="#352B25">Eesha.</text>
+<text x="100" y="318" font-family="Arial,sans-serif" font-size="12" letter-spacing="1" fill="#76675B">INFORMATION TECHNOLOGY  ·  PROJECTS  ·  CONTACT</text>
+<path d="M600 278H778" stroke="#AA9681" stroke-width="1"/><path d="M600 296H742" stroke="#AA9681" stroke-width="1"/><path d="M600 314H765" stroke="#AA9681" stroke-width="1"/>
+</svg>
