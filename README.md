@@ -104,6 +104,8 @@ flowchart LR
 
 ---
 
+*Visual note: the project covers are custom illustrations, not product screenshots. The current project repositories do not contain committed application screenshots yet.*
+
 ### More work & practice
 
 [![More work — portfolio and practice repositories](assets/portfolio-cover.svg)](https://github.com/eeshajeyaraj-bot?tab=repositories)
