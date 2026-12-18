@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Eesha Bharathy — The Ivory Journal</title><desc id="desc">Warm ivory editorial banner with an understated EB monogram and technology studio identity.</desc>
+<rect width="1200" height="360" fill="#F4EFE6"/>
+<path d="M850 0H1200V360H980C1035 260 1005 150 850 0Z" fill="#DED1BF" opacity=".52"/>
+<path d="M1010 0C1080 100 1120 230 1060 360" fill="none" stroke="#AA9681" stroke-width="1.2" opacity=".7"/>
+<circle cx="1035" cy="178" r="104" fill="none" stroke="#AA9681" stroke-width="1"/>
+<circle cx="1035" cy="178" r="88" fill="none" stroke="#AA9681" stroke-width=".7" opacity=".65"/>
+<text x="1035" y="195" text-anchor="middle" fill="#352B25" font-family="Georgia,serif" font-size="58" letter-spacing="-5">EB</text>
+<text x="74" y="70" fill="#A96F55" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">INDEPENDENT TECHNOLOGY STUDIO  /  001</text>
+<text x="70" y="178" fill="#352B25" font-family="Georgia,serif" font-size="76" letter-spacing="-2">Eesha Bharathy</text>
+<path d="M74 210H690" stroke="#AA9681" stroke-width="1"/>
+<text x="74" y="252" fill="#352B25" font-family="Arial,sans-serif" font-size="22">Thoughtful software. Practical ideas.</text>
+<text x="74" y="291" fill="#76675B" font-family="Arial,sans-serif" font-size="15" letter-spacing="1.2">INFORMATION TECHNOLOGY  ·  FULL-STACK  ·  DATA &amp; ANALYTICS</text>
+<text x="74" y="333" fill="#AA9681" font-family="monospace" font-size="10" letter-spacing="2">BUILD WITH INTENTION  /  LEARN IN PUBLIC</text>
+</svg>
