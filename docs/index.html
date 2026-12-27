@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eesha's Reading Room</title>
+<style>
+:root{--ivory:#f4efe6;--ink:#352b25;--clay:#a96f55}
+html,body{margin:0;height:100%;overflow:hidden;background:#171b2b;font-family:Georgia,serif;color:var(--ivory)}
+canvas{display:block;touch-action:none;cursor:grab}
+header{position:fixed;top:16px;left:16px;right:16px;pointer-events:none}
+h1{margin:0;font-size:22px;font-weight:400}p.h{margin:4px 0 0;font-size:13px;opacity:.75}
+nav{position:fixed;left:16px;right:16px;bottom:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button{font:14px Georgia,serif;background:#252b42;color:var(--ivory);border:1px solid #59607f;border-radius:20px;padding:8px 14px;cursor:pointer}
+#card{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(340px,calc(100% - 64px));max-height:70%;overflow:auto;background:var(--ivory);color:var(--ink);padding:24px;border-radius:4px 14px 14px 4px;border-left:10px solid var(--clay);box-shadow:0 20px 60px #0009;display:none}
+#card h2{margin:0 0 8px;font-weight:400}#card a{color:#8a4f37;display:inline-block;margin:6px 14px 0 0}
+#card button{float:right;background:none;color:var(--ink);border:0;font-size:22px;padding:0 0 0 8px}
+#fail{display:none;position:fixed;top:40%;width:100%;text-align:center}
+</style></head><body>
+<header><h1>Eesha Bharathy's reading room</h1><p class="h">Drag to look around · pinch or scroll to zoom · drag the mug, plant and cat · tap books and the lamp</p></header>
+<div id="card"><button aria-label="Close">×</button><div></div></div>
+<nav></nav><p id="fail">The 3D room could not load. <a style="color:#f4efe6" href="https://github.com/eeshajeyaraj-bot">Visit my GitHub</a></p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const G='https://github.com/eeshajeyaraj-bot';
+const link=(u,t)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+const BOOKS=[
+['About me','#a96f55','<p>Information Technology undergraduate and student developer who builds in public. I love reading, and I turn practical problems into usable software.</p>'],
+['StudyVerse','#3f7f78','<p>A collaborative study workspace with study rooms, live chat, media sharing and focus sessions. Built with React, Vite and Supabase.</p>'+link('https://study-verse-sable.vercel.app','Open the app')+link(G+'/StudyVerse','Code')],
+['CrisisCoach','#8c3f4d','<p>Scenario-based decision practice with AI-assisted feedback and an after-action report. Built with React, TypeScript and Supabase.</p>'+link(G+'/Crisis-Coach-Simulator-','Code')],
+['Skills','#4a5a8a','<p>Python, C, JavaScript, TypeScript, React, HTML, CSS, Supabase, PostgreSQL, SQL, Pandas, NumPy, Git.</p>'],
+['Recognition','#b08a3e','<p>Deloitte Data Analytics and BCG Data Science job simulations. Smart India Hackathon finalist project: KernelSense.</p>'],
+['Contact','#5f7048','<p>Open to internships and collaborations.</p>'+link('https://www.linkedin.com/in/eesha-bharathy-j-79818832b','LinkedIn')+link('mailto:eeshajeyaraj@gmail.com','Email')+link(G,'GitHub')]];
+const card=document.getElementById('card');
+function show(i){card.lastElementChild.innerHTML=`<h2>${BOOKS[i][0]}</h2>${BOOKS[i][2]}`;card.style.display='block';books.forEach((b,j)=>b.userData.out=i===j)}
+function hide(){card.style.display='none';books.forEach(b=>b.userData.out=false)}
+card.firstElementChild.onclick=hide;addEventListener('keydown',e=>e.key==='Escape'&&hide());
+BOOKS.forEach((b,i)=>{const n=document.createElement('button');n.textContent=b[0];n.onclick=()=>show(i);document.querySelector('nav').appendChild(n)});
+let R;try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){document.getElementById('fail').style.display='block';return}
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.outputEncoding=THREE.sRGBEncoding;document.body.prepend(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color('#171b2b');
+const C=new THREE.PerspectiveCamera(40,1,.1,100),books=[],movers=[],taps=[];
+const col=c=>new THREE.Color(c).convertSRGBToLinear();
+const mat=(c,o={})=>new THREE.MeshStandardMaterial(Object.assign({color:col(c),roughness:.75},o));
+function mesh(g,m,x,y,z,p=S){const o=new THREE.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o}
+const box=(w,h,d,c,x,y,z,p)=>mesh(new THREE.BoxGeometry(w,h,d),mat(c),x,y,z,p);
+const cyl=(a,b,h,c,x,y,z,p)=>mesh(new THREE.CylinderGeometry(a,b,h,32),mat(c),x,y,z,p);
+const ball=(r,c,x,y,z,p)=>mesh(new THREE.SphereGeometry(r,24,16),mat(c),x,y,z,p);
+function tex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'));const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=8;return t}
+// room
+box(12,.2,8,'#4a382e',0,-.1,1);for(let x=-5;x<6;x++)box(.02,.01,8,'#2d211b',x,.01,1);
+box(12,7,.2,'#343b59',0,3.5,-2);box(.2,7,8,'#2b314b',-6,3.5,1);
+box(5,.03,3,'#7d4a45',0,.02,1.2);
+// window
+const sky=tex(512,384,g=>{const gr=g.createLinearGradient(0,0,0,384);gr.addColorStop(0,'#1d2a5c');gr.addColorStop(1,'#c9788c');g.fillStyle=gr;g.fillRect(0,0,512,384);g.fillStyle='#fff6d8';g.beginPath();g.arc(400,80,30,0,7);g.fill();
+for(let x=0,i=0;x<512;x+=52,i++){const h=90+(i*67)%140;g.fillStyle='#141c38';g.fillRect(x,384-h,46,h);g.fillStyle='#ffd27a';for(let y=396-h;y<370;y+=22)for(let k=8;k<36;k+=14)if((k+y+i)%3)g.fillRect(x+k,y,6,9)}});
+mesh(new THREE.PlaneGeometry(3.4,2.4),new THREE.MeshBasicMaterial({map:sky}),0,3.1,-1.88);
+[[0,4.34,3.6,.12],[0,1.86,3.8,.16],[-1.74,3.1,.12,2.5],[1.74,3.1,.12,2.5],[0,3.1,.06,2.4]].forEach(a=>box(a[2],a[3],.16,'#1f2437',a[0],a[1],-1.84));
+// shelves with decorative books
+const cols=['#a96f55','#3f7f78','#8c3f4d','#4a5a8a','#b08a3e','#c5b39d'];
+function row(x,y,n){box(2,.1,.55,'#8a5a3c',x,y,-1.62);let px=x-.9;for(let i=0;i<n;i++){const w=.09+(i*7%5)*.022,h=.45+(i*11%7)*.04;box(w,h,.36,cols[(i*5+n)%6],px+w/2,y+.05+h/2,-1.62);px+=w+.012}}
+row(-3.2,4.2,11);row(-3.2,3.1,8);row(3.2,4.2,9);
+// featured books
+const feat=new THREE.Group();S.add(feat);box(2.9,.12,.7,'#8a5a3c',3.2,2.55,-1.55,feat);
+BOOKS.forEach((b,i)=>{const h=1+(i%3)*.08,g=new THREE.Group();g.position.set(1.98+i*.49,2.61+h/2,-1.5);feat.add(g);
+const spine=tex(128,512,c=>{c.fillStyle=b[1];c.fillRect(0,0,128,512);c.fillStyle='#f4efe6';c.fillRect(10,28,108,5);c.fillRect(10,478,108,5);c.translate(64,256);c.rotate(Math.PI/2);c.font='52px Georgia';c.textAlign='center';c.textBaseline='middle';c.fillText(b[0],0,0,420)});
+const m=mat(b[1]),paper=mat('#e9e0cc');mesh(new THREE.BoxGeometry(.4,h,.5),[m,m,paper,m,mat('#ffffff',{map:spine}),m],0,0,0,g);
+g.userData={i,z:-1.5,out:false};g.children[0].userData.tap=()=>show(i);books.push(g);taps.push(g.children[0])});
+// desk
+box(5.4,.16,1.7,'#9a6542',0,1.3,-.6);[[-2.5,-1.3],[2.5,-1.3],[-2.5,.1],[2.5,.1]].forEach(p=>box(.14,1.25,.14,'#5a3a28',p[0],.62,p[1]));
+// open book
+const page=tex(256,320,c=>{c.fillStyle='#f4efe6';c.fillRect(0,0,256,320);c.fillStyle='#6f6153';for(let y=40;y<290;y+=22)c.fillRect(30,y,150+(y*7)%50,5)});
+[-1,1].forEach(s=>{box(.66,.04,.86,'#8c3f4d',s*.33,1.4,-.25);const p=mesh(new THREE.BoxGeometry(.6,.05,.8),mat('#ffffff',{map:page}),s*.31,1.445,-.25);p.rotation.z=s*.06;p.userData.tap=()=>show(0);taps.push(p)});
+// movable things
+function mover(x,z){const g=new THREE.Group();g.position.set(x,1.38,z);S.add(g);movers.push(g);return g}
+const mug=mover(1.2,-.1);cyl(.17,.15,.34,'#e9e0cc',0,.17,0,mug);mesh(new THREE.TorusGeometry(.09,.028,12,24),mat('#e9e0cc'),.18,.18,0,mug);cyl(.145,.145,.01,'#4b2e1f',0,.345,0,mug);
+const plant=mover(2.1,-.8);cyl(.24,.17,.34,'#b5654a',0,.17,0,plant);for(let i=0;i<14;i++){const a=i*2.4,l=ball(.14,'#4f9a6e',Math.cos(a)*(.06+i%3*.08),.42+i*.033,Math.sin(a)*(.06+i%3*.08),plant);l.scale.set(1,.45,.7);l.rotation.set(.3,a,.5)}
+const cat=mover(-1.6,-.4),fur='#d99a5b';ball(.3,fur,0,.24,0,cat).scale.set(1.25,.8,1);ball(.19,fur,.28,.46,.12,cat);
+[-.1,.1].forEach(d=>{cyl(0,.07,.14,fur,.28+d,.66,.12,cat);ball(.022,'#1b1b1b',.28+d*.65,.49,.3,cat)});ball(.025,'#c46a6a',.28,.44,.31,cat);
+mesh(new THREE.TorusGeometry(.26,.055,10,30,3.6),mat(fur),-.15,.07,.12,cat).rotation.x=Math.PI/2;
+// lamp
+cyl(.24,.27,.07,'#2a2f45',-2.3,1.41,-.9);cyl(.035,.035,1,'#2a2f45',-2.3,1.9,-.9);
+const shade=cyl(.18,.36,.34,'#d7a25a',-2.3,2.45,-.9);shade.material.emissive=col('#ffb457');
+const warm=new THREE.PointLight(0xffb866,1.3,9,1.6);warm.position.set(-2.2,2.25,-.6);warm.castShadow=true;warm.shadow.bias=-.004;S.add(warm);
+let on=true;const toggle=()=>{on=!on;warm.intensity=on?1.3:0;shade.material.emissiveIntensity=on?.7:0};shade.material.emissiveIntensity=.7;shade.userData.tap=toggle;taps.push(shade);
+S.add(new THREE.HemisphereLight(0x8b9bd8,0x3a2a22,.65));const moon=new THREE.DirectionalLight(0x9db4ff,.45);moon.position.set(3,6,5);moon.castShadow=true;S.add(moon);
+// controls
+const ray=new THREE.Raycaster(),m2=new THREE.Vector2(),plane=new THREE.Plane(new THREE.Vector3(0,1,0),-1.55),hit=new THREE.Vector3();
+let yaw=.12,pitch=.16,zoom=1,drag=null,moved=0,pinch=0;const P=new Map(),E=R.domElement;
+function aim(e){m2.set(e.clientX/innerWidth*2-1,-e.clientY/innerHeight*2+1);ray.setFromCamera(m2,C)}
+E.onpointerdown=e=>{E.setPointerCapture(e.pointerId);P.set(e.pointerId,[e.clientX,e.clientY]);moved=P.size>1?99:0;pinch=0;aim(e);
+const h=ray.intersectObjects(movers,true)[0];drag=null;if(h){let o=h.object;while(!movers.includes(o))o=o.parent;drag=o}};
+E.onpointermove=e=>{const p=P.get(e.pointerId);if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];P.set(e.pointerId,[e.clientX,e.clientY]);moved+=Math.abs(dx)+Math.abs(dy);
+if(P.size>1){const[a,b]=[...P.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoom=Math.min(1.5,Math.max(.55,zoom*pinch/d));pinch=d}
+else if(drag){aim(e);if(ray.ray.intersectPlane(plane,hit))drag.position.set(Math.max(-2.5,Math.min(2.5,hit.x)),1.38,Math.max(-1.2,Math.min(.1,hit.z)))}
+else{yaw=Math.max(-.65,Math.min(.65,yaw-dx*.005));pitch=Math.max(-.02,Math.min(.6,pitch+dy*.004))}};
+E.onpointerup=e=>{P.delete(e.pointerId);if(moved<8){aim(e);const h=ray.intersectObjects(taps)[0];h?h.object.userData.tap():hide()}drag=null;pinch=0};
+E.onpointercancel=e=>{P.delete(e.pointerId);drag=null};
+E.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.min(1.5,Math.max(.55,zoom+e.deltaY*.001))},{passive:false});
+function size(){R.setSize(innerWidth,innerHeight);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();const t=C.aspect<.9,k=t?1.7:1;feat.scale.set(k,k,1);feat.position.set(t?-3.2*k:0,t?5-2.55*k:0,t?.1:0)}addEventListener('resize',size);size();
+(function loop(){requestAnimationFrame(loop);const d=Math.max(9.5,11.5/C.aspect)*zoom;
+C.position.set(Math.sin(yaw)*Math.cos(pitch)*d,2.5+Math.sin(pitch)*d,-.8+Math.cos(yaw)*Math.cos(pitch)*d);C.lookAt(0,2.4,-.8);
+books.forEach(b=>b.position.z+=((b.userData.out?-1.05:b.userData.z)-b.position.z)*.15);R.render(S,C)})();
+})();
+</script></body></html>
