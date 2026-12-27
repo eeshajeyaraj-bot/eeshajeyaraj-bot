@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>
-<title>Eesha's Reading Room</title>
+<title>One more chapter</title>
 <style>
 html,body{margin:0;height:100%;overflow:hidden;background:#07080f;font-family:system-ui,sans-serif;color:#171a2b}
 canvas{display:block;width:100%;height:100%;touch-action:none}
@@ -102,6 +102,6 @@ let prev;requestAnimationFrame(function loop(now){const d=Math.min(.033,(now-(pr
 x.setTransform(sc,0,0,sc,ox,oy);x.lineJoin=x.lineCap='round';back();
 const draw=o=>{step(o,d);x.save();x.translate(o.x,o.y);x.rotate(o.a);o.draw();x.restore()};
 items.filter(o=>!o.loose&&o!==held&&o.y<950).forEach(draw);girl();items.filter(o=>!o.loose&&o!==held&&o.y>=950).forEach(draw);items.filter(o=>o.loose||o===held).forEach(draw);
-glow(TEAL,16,()=>text("EESHA'S READING ROOM",500,45,38,'#e9fffb'));text('tap a screen · tap her headphones for music · drag and throw',500,90,22,'#9fb3c8');requestAnimationFrame(loop)});
+glow(TEAL,16,()=>text("ONE MORE CHAPTER",500,45,38,'#e9fffb'));text('tap · drag · play',500,90,22,'#9fb3c8');requestAnimationFrame(loop)});
 </script>
 </body></html>

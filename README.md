@@ -3,7 +3,7 @@
   <img alt="Eesha Bharathy, IT student and developer, shown as an open book" src="assets/book-light.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://eeshajeyaraj-bot.github.io/eeshajeyaraj-bot/"><strong>Step into my reading room →</strong></a></p>
+<p align="center"><a href="https://eeshajeyaraj-bot.github.io/eeshajeyaraj-bot/"><strong>One more chapter →</strong></a></p>
 
 ## Table of contents
 
