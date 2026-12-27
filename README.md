@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://eeshajeyaraj-bot.github.io/eeshajeyaraj-bot/"><img alt="One more chapter: a girl at a glowing desk as the screens switch on" src="assets/room-preview.webp" width="640"></a>
+  <a href="https://eeshajeyaraj-bot.github.io/eeshajeyaraj-bot/"><img alt="One more chapter: a book with Eesha Bharathy on the cover, turning its pages" src="assets/book-preview.webp" width="420"></a>
 </p>
 
 <p align="center"><a href="https://eeshajeyaraj-bot.github.io/eeshajeyaraj-bot/"><strong>Turn the page: tap to enter my room →</strong></a></p>
