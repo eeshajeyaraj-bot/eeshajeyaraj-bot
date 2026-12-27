@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">Midnight Library — Eesha Bharathy J.</title>
+  <desc id="desc">An original, quiet midnight workspace illustration with a developer at a desk, rain-streaked city windows, two monitors, books, a warm lamp and a small plant.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171923"/><stop offset="1" stop-color="#242331"/></linearGradient>
+    <linearGradient id="window" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#30374a"/><stop offset="1" stop-color="#1b2432"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9A15E" stop-opacity=".42"/><stop offset="1" stop-color="#E9A15E" stop-opacity="0"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292c3b"/><stop offset="1" stop-color="#1b202b"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+    <pattern id="grain" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" fill="#F3EBDD" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="440" rx="22" fill="url(#bg)"/>
+  <circle cx="920" cy="290" r="170" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M0 0h1200v440H0z" fill="url(#grain)" opacity=".24"/>
+  <g fill="#F3EBDD">
+    <text x="66" y="72" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" fill="#A995F5">PERSONAL DEVELOPER PROFILE</text>
+    <text x="64" y="160" font-family="Georgia,serif" font-size="43" letter-spacing="-.8">Eesha Bharathy J.</text>
+    <rect x="66" y="184" width="54" height="2" rx="1" fill="#E9A15E"/>
+    <text x="66" y="222" font-family="Arial,sans-serif" font-size="15" fill="#D9D3CB">Thoughtful engineering.</text>
+    <text x="66" y="246" font-family="Arial,sans-serif" font-size="15" fill="#D9D3CB">Curious by design.</text>
+    <text x="66" y="340" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.5" fill="#8F8D9D">PYTHON  /  FULL STACK  /  DATA  /  AI</text>
+  </g>
+  <!-- rain-lit city window -->
+  <rect x="670" y="34" width="470" height="245" rx="8" fill="#101722" stroke="#555366" stroke-width="2"/>
+  <rect x="679" y="43" width="452" height="227" rx="3" fill="url(#window)"/>
+  <g fill="#59647a" opacity=".7">
+    <path d="M700 197h42v-78h42v78h20v-112h46v112h25v-62h47v62h24v-97h52v97h30v-130h45v130h32v-75h48v75h26v-105h45v105h20v-55h31v55h16v65H700z"/>
+  </g>
+  <g fill="#E9A15E" opacity=".65">
+    <path d="M710 138h5v7h-5zm16 0h5v7h-5zm70-30h5v7h-5zm18 0h5v7h-5zm83 51h5v7h-5zm21 0h5v7h-5zm79-65h5v7h-5zm18 0h5v7h-5zm61 43h5v7h-5zm19 0h5v7h-5zm-350 76h5v7h-5zm137 0h5v7h-5z"/>
+  </g>
+  <g stroke="#A995F5" stroke-width="1.5" opacity=".35" stroke-linecap="round">
+    <path d="M735 55l-8 39m37-23l-7 34m62-39l-9 46m48-31l-8 40m58-59l-8 42m58-29l-8 40m70-48l-8 40m52-21l-7 38m56-53l-8 40m47-18l-7 36"/>
+  </g>
+  <path d="M902 43v227M679 160h452" stroke="#777184" stroke-width="2" opacity=".7"/>
+  <!-- desk and shelves -->
+  <path d="M620 328h540v16H620z" fill="#5B4540"/>
+  <path d="M650 344h490v18H650z" fill="#30282D"/>
+  <rect x="1090" y="72" width="42" height="165" rx="3" fill="#30282D"/>
+  <g>
+    <rect x="1096" y="90" width="9" height="54" rx="2" fill="#A87969"/>
+    <rect x="1108" y="80" width="8" height="64" rx="2" fill="#E9A15E"/>
+    <rect x="1119" y="99" width="7" height="45" rx="2" fill="#A995F5"/>
+    <path d="M1093 147h35v4h-35z" fill="#77605A"/>
+    <rect x="1098" y="159" width="8" height="62" rx="2" fill="#8C7063"/>
+    <rect x="1109" y="166" width="8" height="55" rx="2" fill="#D1C0A8"/>
+    <rect x="1120" y="154" width="7" height="67" rx="2" fill="#5B6478"/>
+  </g>
+  <!-- person, viewed from behind -->
+  <path d="M785 325c2-61 14-105 55-128 27-15 65-14 92 1 36 20 49 67 52 127z" fill="#F3EBDD"/>
+  <path d="M824 223c-5-31 7-67 37-76 35-10 68 16 68 53 0 21-10 36-27 48l-53-2z" fill="#26212A"/>
+  <path d="M837 177c-7-30 10-51 38-54 29-3 51 19 47 48-3 23-18 35-38 38-24 3-42-10-47-32z" fill="#171923"/>
+  <path d="M848 132c-12-9-18-20-15-29 12 5 23 5 34 0 11-5 22-5 32 1 10 7 15 17 13 29-12-7-23-8-34-4-11 4-20 5-30 3z" fill="#171923"/>
+  <path d="M865 115c-8 15-16 20-27 23" stroke="#3B3036" stroke-width="7" stroke-linecap="round"/>
+  <!-- monitors -->
+  <rect x="704" y="235" width="126" height="78" rx="5" fill="#11131B" stroke="#777184" stroke-width="2"/>
+  <rect x="712" y="243" width="110" height="61" rx="2" fill="url(#screen)"/>
+  <path d="M725 257h45m-45 10h70m-70 10h50m-50 10h62" stroke="#A995F5" stroke-width="2" opacity=".8" stroke-linecap="round"/>
+  <path d="M765 313v15m-22 0h44" stroke="#8B8796" stroke-width="4" stroke-linecap="round"/>
+  <rect x="950" y="226" width="142" height="87" rx="5" fill="#11131B" stroke="#777184" stroke-width="2"/>
+  <rect x="958" y="234" width="126" height="70" rx="2" fill="url(#screen)"/>
+  <path d="M970 249h39m-39 10h65m-65 10h49m-49 10h72m-72 10h45" stroke="#E9A15E" stroke-width="2" opacity=".8" stroke-linecap="round"/>
+  <path d="M1021 313v15m-22 0h44" stroke="#8B8796" stroke-width="4" stroke-linecap="round"/>
+  <!-- lamp -->
+  <path d="M655 323l20-82 8 2-14 80" fill="#A87969"/>
+  <path d="M651 245q24-35 50 0l-7 12h-36z" fill="#E9A15E"/>
+  <path d="M665 258l-28 63h85l-23-63z" fill="url(#glow)" opacity=".75"/>
+  <ellipse cx="677" cy="329" rx="32" ry="5" fill="#A87969"/>
+  <!-- open notebook and plant -->
+  <path d="M855 330q28-17 57 0v26q-29-16-57 0z" fill="#D8C8B4"/>
+  <path d="M912 330q29-17 57 0v26q-28-16-57 0z" fill="#F3EBDD"/>
+  <path d="M911 330v27" stroke="#A87969" stroke-width="1.5"/>
+  <path d="M868 337h31m-31 6h27m28-6h29m-29 6h25" stroke="#A87969" stroke-width="1" opacity=".8"/>
+  <path d="M1135 327q-4-38 14-52m-12 29q-20-25-29-12 7 17 29 18m-12-24q3-25 22-25 2 17-22 25" fill="#788B79"/>
+  <path d="M1125 328h35l-5 17h-25z" fill="#A87969"/>
+  <path d="M620 362h540" stroke="#A995F5" stroke-width="1" opacity=".28"/>
+  <rect x="0" y="0" width="1200" height="440" rx="22" fill="none" stroke="#777184" stroke-opacity=".25"/>
+</svg>
