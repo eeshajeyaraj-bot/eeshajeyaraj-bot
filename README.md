@@ -1,24 +1,25 @@
-![Eesha Bharathy — developer profile](assets/ivory-journal-header.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/book-dark.svg">
+  <img alt="Eesha Bharathy, IT student and developer, shown as an open book" src="assets/book-light.svg" width="100%">
+</picture>
 
-<p align="center"><strong>Information Technology undergraduate</strong> &nbsp;·&nbsp; Full-stack development &nbsp;·&nbsp; Data &amp; analytics</p>
+## Table of contents
 
-<p align="center">I turn practical problems into thoughtful, usable software. My projects explore two things I care about: making collaboration easier and helping people make better-informed decisions.</p>
-
-<p align="center">
-  <a href="#selected-projects">01 &nbsp; Explore projects</a> &nbsp; / &nbsp;
-  <a href="#technical-toolkit">02 &nbsp; Technical skills</a> &nbsp; / &nbsp;
-  <a href="#about-my-journey">03 &nbsp; About my journey</a> &nbsp; / &nbsp;
-  <a href="#certifications-and-achievements">04 &nbsp; Recognition</a> &nbsp; / &nbsp;
-  <a href="#lets-connect">05 &nbsp; Connect</a>
-</p>
+| Chapter | Title |
+|:--:|:--|
+| II | [The bookshelf: selected projects](#ii--the-bookshelf) |
+| III | [The reference shelf: technical toolkit](#iii--the-reference-shelf) |
+| IV | [About the author](#iv--about-the-author) |
+| V | [Honourable mentions](#v--honourable-mentions) |
+| VI | [Write to me](#vi--write-to-me) |
 
 ---
 
-## Selected projects
+## II · The bookshelf
 
 *Start with the problem, then follow the implementation.*
 
-### 01 — StudyVerse
+### Volume 1 · StudyVerse
 [![StudyVerse — collaborative learning workspace](assets/studyverse-cover.svg)](https://github.com/eeshajeyaraj-bot/StudyVerse)
 
 **A collaborative study workspace for focused learning, shared resources and real-time discussion.**
@@ -62,7 +63,7 @@ flowchart LR
 
 ---
 
-### 02 — CrisisCoach
+### Volume 2 · CrisisCoach
 [![CrisisCoach — scenario-based decision practice](assets/crisiscoach-cover.svg)](https://github.com/eeshajeyaraj-bot/Crisis-Coach-Simulator-)
 
 **A scenario-based practice experience that turns decisions into feedback and reflection.**
@@ -106,7 +107,7 @@ flowchart LR
 
 *Visual note: the project covers are custom illustrations, not product screenshots. The current project repositories do not contain committed application screenshots yet.*
 
-### More work & practice
+### Appendix · More work and practice
 
 [![More work — portfolio and practice repositories](assets/portfolio-cover.svg)](https://github.com/eeshajeyaraj-bot?tab=repositories)
 
@@ -114,7 +115,7 @@ flowchart LR
 - [Python practice](https://github.com/eeshajeyaraj-bot/placements) — a collection of programming exercises and problem-solving practice.
 - [All repositories](https://github.com/eeshajeyaraj-bot?tab=repositories)
 
-## Technical toolkit
+## III · The reference shelf
 
 *Tools I have used in projects, coursework and hands-on practice.*
 
@@ -128,13 +129,15 @@ flowchart LR
 
 I’m continuing to strengthen my full-stack foundations, data structures and algorithms, and practical data analysis.
 
-## About my journey
+## IV · About the author
+
+Away from the keyboard, you will usually find me reading.
 
 I’m an Information Technology undergraduate who learns best by building, testing and improving real things. I enjoy moving between the user experience and the engineering underneath it: how a feature feels, how its data moves, and what happens when something goes wrong.
 
 My current direction sits at the intersection of **full-stack product development**, **data-informed problem solving** and **useful AI features**. I value clear communication, thoughtful interfaces and steady iteration over technology for its own sake.
 
-## Certifications and achievements
+## V · Honourable mentions
 
 **Job simulations**
 
@@ -150,7 +153,7 @@ My current direction sits at the intersection of **full-stack product developmen
 
 Full-stack applications · Data analytics · AI-assisted workflows · Human-centred product design · Reliable software systems
 
-## Let's connect
+## VI · Write to me
 
 I’m open to internship opportunities, collaborative projects and conversations with people building useful technology.
 
@@ -160,5 +163,5 @@ I’m open to internship opportunities, collaborative projects and conversations
 
 ---
 
-<p align="center"><sub>BUILT WITH CURIOSITY · IMPROVED THROUGH PRACTICE</sub></p>
+<p align="center"><sub><em>To be continued…</em></sub></p>
 <p align="center"><sub>EB. &nbsp; / &nbsp; 2026</sub></p>
