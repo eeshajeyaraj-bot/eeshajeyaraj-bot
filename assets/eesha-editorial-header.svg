@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Eesha Bharathy J.</title>
+  <desc id="desc">An understated warm ivory editorial header for an Information Technology student and software developer.</desc>
+  <rect width="1200" height="280" fill="#F5F0E8"/>
+  <rect x="32" y="30" width="1136" height="220" fill="none" stroke="#C8B7A5" stroke-width="1"/>
+  <path d="M72 190 H1128" stroke="#C8B7A5" stroke-width="1"/>
+  <circle cx="1080" cy="82" r="28" fill="none" stroke="#B97861" stroke-width="1.5"/>
+  <circle cx="1080" cy="82" r="5" fill="#B97861"/>
+  <path d="M1050 82 H1110 M1080 52 V112" stroke="#B97861" stroke-width="0.8" opacity="0.7"/>
+  <text x="88" y="111" fill="#3E302B" font-family="Georgia, 'Times New Roman', serif" font-size="48" letter-spacing="1.1">Eesha Bharathy J.</text>
+  <text x="91" y="151" fill="#80675B" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3.2">INFORMATION TECHNOLOGY</text>
+  <text x="91" y="222" fill="#66564E" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.6">THOUGHTFUL SOFTWARE · PRACTICAL IDEAS · CONTINUOUS LEARNING</text>
+  <text x="1110" y="222" text-anchor="end" fill="#B97861" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">EB / 01</text>
+</svg>
